@@ -1,0 +1,80 @@
+.testimonials-section {
+  background: #f8f8f8;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* .testimonials-title {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  margin-bottom: 32px;
+  font-weight: 600;
+} */
+
+.testimonials-title {
+  display: inline-block;
+  background: #fff;
+  color: #222;
+  font-size: 13px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  letter-spacing: 2.2px;
+  font-weight: 600;
+  padding: 0 16px;
+  position: relative;
+  z-index: 1;
+  text-transform: uppercase;
+  margin-bottom: 40px;
+}
+
+.testimonials-row {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  position: relative;
+  background: white;
+  border-radius: 10px;
+  padding: 40px 20px 20px;
+  width: 280px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.testimonial-img {
+  position: absolute;
+  top: -25px;
+  left: -20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+  box-shadow: 0 0 0 3px #f8f8f8;
+}
+
+.testimonial-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.testimonial-name {
+  font-weight: 600;
+  color: #333;
+}
+
+.testimonial-stars {
+  color: #fbc02d;
+  font-size: 0.95rem;
+}
+
+.testimonial-text {
+  color: #555;
+  line-height: 1.5;
+  font-style: italic;
+}

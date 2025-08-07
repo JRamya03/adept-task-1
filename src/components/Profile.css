@@ -1,0 +1,329 @@
+/* ========== Desktop default (unchanged appearance) ========== */
+.profile-container {
+  display: flex;
+  padding: 70px;
+  gap: 10px;
+  background: #fff;
+  align-items: flex-start;
+}
+
+.profile-left-column {
+  display: block;
+  min-width: 260px;
+}
+
+/* Sidebar */
+.profile-sidebar {
+  width: 260px;
+  text-align: left;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.profile-info-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+}
+
+.profile-info-name {
+  margin: 0;
+  font-weight: 500;
+  font-size: 18px;
+  color: #222;
+}
+
+.profile-info-email {
+  margin: 0;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.profile-links {
+  margin-top: 18px;
+}
+
+.profile-links div {
+  text-align: left;
+  margin: 24px 0;
+  cursor: pointer;
+}
+
+.profile-links .active {
+  font-weight: bold;
+  border-bottom: 1px solid gray;
+  padding-bottom: 6px;
+}
+
+.profile-links small {
+  color: gray;
+}
+
+/* Form wrapper (desktop styling preserved) */
+.profile-form-wrapper {
+  width: 780px; /* desktop fixed width preserved */
+  border: 1px solid #333;
+  padding: 40px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.profile-title {
+  text-align: left;
+  font-size: 30px;
+  margin-bottom: 28px;
+  font-weight: 500;
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.profile-form .name-row {
+  display: flex;
+  gap: 16px;
+}
+
+.profile-form .name-row input {
+  flex: 1;
+}
+
+.profile-btn {
+  background: #333;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+  font-size: 1rem;
+  color: #222;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.breadcrumb-home {
+  cursor: pointer;
+  font-weight: 500;
+  transition: text-decoration 0.15s;
+}
+.breadcrumb-home:hover {
+  text-decoration: underline;
+}
+.breadcrumb-current {
+  color: #888;
+  cursor: default;
+}
+
+/*  Tablet adjustments (<= 900px) */
+@media (max-width: 900px) {
+  .profile-container {
+    padding: 40px;
+    gap: 18px;
+  }
+
+ 
+  .profile-form-wrapper {
+    width: calc(100% - 300px);
+    max-width: 680px;
+    padding: 32px;
+  }
+
+  .profile-left-column {
+    min-width: 240px;
+  }
+}
+
+/* Mobile layout (<= 480px) */
+@media (max-width: 480px) {
+  .profile-container {
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .profile-left-column {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .breadcrumb {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+  }
+
+
+  .profile-sidebar {
+    width: 100%;
+    display: block;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+  }
+
+  .profile-info {
+    gap: 12px;
+    padding: 6px 0;
+    align-items: center;
+  }
+
+  .profile-info-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    margin-bottom: 0;
+  }
+
+  .profile-info-details {
+    margin-top: 6px;
+  }
+
+  .profile-info-name {
+    font-size: 18px;
+    margin: 0;
+    color: #222;
+  }
+
+  .profile-info-email {
+    font-size: 13px;
+    color: #8b8b8b;
+    margin-top: 4px;
+    font-weight: 400;
+  }
+
+  .mobile-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .mobile-section-text {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .mobile-section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+  }
+
+  .mobile-section-sub {
+    font-size: 12px;
+    color: #8b8b8b;
+    font-weight: 400;
+  }
+
+  .mobile-header-right {
+    display: flex;
+    align-items: center;
+    padding-right: 6px;
+  }
+
+  .mobile-chevron {
+    font-size: 22px;
+    color: #222;
+    transform: rotate(0deg);
+    line-height: 1;
+  }
+
+  /* thin solid divider under header (matches screenshot) */
+  .mobile-header::after {
+    content: "";
+    display: block;
+    height: 1px;
+    background: #222;
+    opacity: 0.12;
+    margin-top: 8px;
+    width: 100%;
+  }
+
+  /* Form wrapper becomes full width, remove heavy border */
+  .profile-form-wrapper {
+    width: 100%;
+    padding: 12px 0 8px 0;
+    border: none;
+    background: transparent;
+  }
+
+  /* Hide the desktop/tabs title on mobile */
+  .profile-title {
+    display: none;
+  }
+
+  .profile-form {
+    padding-top: 12px;
+  }
+
+  /* Inputs: thin borders, stacked, matching spacing */
+  .profile-form input {
+    padding: 14px 12px;
+    margin-bottom: 14px;
+    border: 1px solid #e6e6e6;
+    border-radius: 0;
+    background: #fff;
+    font-size: 14px;
+    box-shadow: none;
+  }
+
+  /* In the screenshot the first field looks emphasized with a thin boxed outline.
+     Add a slightly darker 1.6px border around the first input to mimic that look. */
+  .profile-form input:first-of-type,
+  .profile-form .name-row input:first-of-type {
+    border: 1.6px solid #222;
+    padding-left: 16px;
+  }
+
+  /* Stack first & last name vertically on mobile */
+  .profile-form .name-row {
+    display: block;
+  }
+
+  .profile-form .name-row input {
+    width: 100%;
+    margin-bottom: 12px;
+  }
+
+  .profile-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    text-align: center;
+    margin-top: 8px;
+    background: #333;
+  }
+}
+
+
+@media (min-width: 481px) {
+  .mobile-header {
+    display: none;
+  }
+}
